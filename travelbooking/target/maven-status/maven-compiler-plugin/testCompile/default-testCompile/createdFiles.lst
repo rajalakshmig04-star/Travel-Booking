@@ -1,0 +1,3 @@
+com\example\travelbooking\controller\TravelControllerTest.class
+com\example\travelbooking\repository\BookingRepositoryTest.class
+com\example\travelbooking\TravelBookingApplicationTests.class
